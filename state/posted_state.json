@@ -701,16 +701,15 @@
       }
     },
     "2026-12-04_cum-paketleme": {
-      "hatalar": {
-        "instagram": {
-          "deneme": 1,
-          "son_hata": "IG media_publish: The requested resource does not exist (The media with ID 18,352,105,432,249,000 cannot be found.) [kod 24/2207006]",
-          "zaman": "2026-12-04T13:02:57.262Z"
-        }
-      },
+      "hatalar": {},
       "facebook": {
         "id": "2429223071154459",
         "zaman": "2026-12-04T13:03:02.785Z"
+      },
+      "instagram": {
+        "id": "17895216276453605",
+        "url": "https://www.instagram.com/stories/esilertriko/4044737081909305188",
+        "zaman": "2026-12-04T13:17:44.251Z"
       }
     }
   },
