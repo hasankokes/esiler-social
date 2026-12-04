@@ -699,6 +699,15 @@
         "id": "1395188817009914_122118122379535735",
         "zaman": "2026-12-04T07:03:12.102Z"
       }
+    },
+    "2026-12-04_cum-paketleme": {
+      "hatalar": {
+        "instagram": {
+          "deneme": 1,
+          "son_hata": "IG media_publish: The requested resource does not exist (The media with ID 18,352,105,432,249,000 cannot be found.) [kod 24/2207006]",
+          "zaman": "2026-12-04T13:02:57.262Z"
+        }
+      }
     }
   },
   "planlar": {
