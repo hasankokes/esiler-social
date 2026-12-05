@@ -731,6 +731,10 @@
           "son_hata": "IG media_publish: The requested resource does not exist (The media with ID 18,352,198,498,249,000 cannot be found.) [kod 24/2207006]",
           "zaman": "2026-12-05T11:02:32.410Z"
         }
+      },
+      "facebook": {
+        "id": "1195599946253291",
+        "zaman": "2026-12-05T11:02:38.577Z"
       }
     }
   },
