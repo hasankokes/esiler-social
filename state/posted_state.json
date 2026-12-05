@@ -725,16 +725,15 @@
       }
     },
     "2026-12-05_cmt-soru-cevap": {
-      "hatalar": {
-        "instagram": {
-          "deneme": 1,
-          "son_hata": "IG media_publish: The requested resource does not exist (The media with ID 18,352,198,498,249,000 cannot be found.) [kod 24/2207006]",
-          "zaman": "2026-12-05T11:02:32.410Z"
-        }
-      },
+      "hatalar": {},
       "facebook": {
         "id": "1195599946253291",
         "zaman": "2026-12-05T11:02:38.577Z"
+      },
+      "instagram": {
+        "id": "18135621532895801",
+        "url": "https://www.instagram.com/stories/esilertriko/4045401065826156191",
+        "zaman": "2026-12-05T11:16:57.558Z"
       }
     }
   },
