@@ -885,9 +885,9 @@
     "2026-12-14_pzt-yeni-gelenler": {
       "hatalar": {
         "instagram": {
-          "deneme": 3,
+          "deneme": 4,
           "son_hata": "IG container oluşturma: An unknown error has occurred. [kod 1]",
-          "zaman": "2026-12-14T05:50:07.260Z"
+          "zaman": "2026-12-14T06:02:49.760Z"
         },
         "facebook": {
           "deneme": 3,
