@@ -881,6 +881,15 @@
         "id": "1792973685127131",
         "zaman": "2026-12-12T11:02:24.988Z"
       }
+    },
+    "2026-12-14_pzt-yeni-gelenler": {
+      "hatalar": {
+        "instagram": {
+          "deneme": 1,
+          "son_hata": "IG container oluşturma: An unknown error has occurred. [kod 1]",
+          "zaman": "2026-12-14T05:32:12.035Z"
+        }
+      }
     }
   },
   "planlar": {
