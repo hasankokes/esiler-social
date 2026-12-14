@@ -884,16 +884,16 @@
     },
     "2026-12-14_pzt-yeni-gelenler": {
       "hatalar": {
-        "instagram": {
-          "deneme": 4,
-          "son_hata": "IG container oluşturma: An unknown error has occurred. [kod 1]",
-          "zaman": "2026-12-14T06:02:49.760Z"
-        },
         "facebook": {
           "deneme": 4,
           "son_hata": "FB hikâye fotoğrafı: An unexpected error has occurred. Please retry your request later. [kod 2]",
           "zaman": "2026-12-14T06:03:16.970Z"
         }
+      },
+      "instagram": {
+        "id": "18079867835787568",
+        "url": "https://www.instagram.com/stories/esilertriko/4051772932279419042",
+        "zaman": "2026-12-14T06:16:49.374Z"
       }
     }
   },
