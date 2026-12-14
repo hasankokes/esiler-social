@@ -893,6 +893,15 @@
         "id": "1629857268446755",
         "zaman": "2026-12-14T06:17:14.471Z"
       }
+    },
+    "2026-12-14_pzt-kartela": {
+      "hatalar": {
+        "instagram": {
+          "deneme": 1,
+          "son_hata": "IG container oluşturma: An unexpected error has occurred. Please retry your request later. [kod 2]",
+          "zaman": "2026-12-14T09:33:03.623Z"
+        }
+      }
     }
   },
   "planlar": {
