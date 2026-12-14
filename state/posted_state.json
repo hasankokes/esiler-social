@@ -888,6 +888,11 @@
           "deneme": 1,
           "son_hata": "IG container oluşturma: An unknown error has occurred. [kod 1]",
           "zaman": "2026-12-14T05:32:12.035Z"
+        },
+        "facebook": {
+          "deneme": 1,
+          "son_hata": "FB hikâye fotoğrafı: An unexpected error has occurred. Please retry your request later. [kod 2]",
+          "zaman": "2026-12-14T05:32:30.152Z"
         }
       }
     }
