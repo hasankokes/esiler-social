@@ -895,16 +895,15 @@
       }
     },
     "2026-12-14_pzt-kartela": {
-      "hatalar": {
-        "instagram": {
-          "deneme": 1,
-          "son_hata": "IG container oluşturma: An unexpected error has occurred. Please retry your request later. [kod 2]",
-          "zaman": "2026-12-14T09:33:03.623Z"
-        }
-      },
+      "hatalar": {},
       "facebook": {
         "id": "1395188817009914_122121856887535735",
         "zaman": "2026-12-14T09:33:15.512Z"
+      },
+      "instagram": {
+        "id": "17919013560486043",
+        "url": "https://www.instagram.com/p/Dg7KluLDNQi/",
+        "zaman": "2026-12-14T09:47:17.838Z"
       }
     }
   },
