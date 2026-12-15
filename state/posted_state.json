@@ -1716,6 +1716,16 @@
       "yedek_urunler": [],
       "metin": 0,
       "olusturma": "2026-12-14T13:31:44.474Z"
+    },
+    "2026-12-15_sal-sevke-hazir": {
+      "urunler": [
+        "913235542",
+        "867108914",
+        "864203507"
+      ],
+      "yedek_urunler": [],
+      "metin": 0,
+      "olusturma": "2026-12-15T06:01:45.311Z"
     }
   },
   "one_cikanlar": {
@@ -1750,7 +1760,7 @@
   "kullanilan_medya": {},
   "sayaclar": {
     "metin:renk_kartelasi": 8,
-    "sevke_hazir": 7,
+    "sevke_hazir": 8,
     "metin:atolye_reels": 7,
     "metin:urun_karti": 7,
     "metin:tek_model_renkler": 7,
