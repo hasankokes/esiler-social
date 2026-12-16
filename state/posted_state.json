@@ -1779,10 +1779,18 @@
       "yedek_urunler": [],
       "metin": 0,
       "olusturma": "2026-12-16T05:30:56.183Z"
+    },
+    "2026-12-16_car-urun-karti": {
+      "urunler": [
+        "864112317"
+      ],
+      "yedek_urunler": [],
+      "metin": 7,
+      "olusturma": "2026-12-16T09:30:57.855Z"
     }
   },
   "one_cikanlar": {
-    "864112317": "2026-12-08",
+    "864112317": "2026-12-16",
     "864203507": "2026-12-25",
     "864548374": "2026-12-22",
     "864636828": "2026-12-10",
@@ -1815,7 +1823,7 @@
     "metin:renk_kartelasi": 8,
     "sevke_hazir": 8,
     "metin:atolye_reels": 8,
-    "metin:urun_karti": 7,
+    "metin:urun_karti": 8,
     "metin:tek_model_renkler": 7,
     "metin:musteri_vitrini": 7,
     "metin:egitici_reels": 7,
