@@ -1837,6 +1837,14 @@
       "yedek_urunler": [],
       "metin": 7,
       "olusturma": "2026-12-17T12:31:08.054Z"
+    },
+    "2026-12-18_cum-vitrin": {
+      "urunler": [],
+      "yedek_urunler": [
+        "880447635"
+      ],
+      "metin": 7,
+      "olusturma": "2026-12-18T07:01:00.549Z"
     }
   },
   "one_cikanlar": {
@@ -1858,7 +1866,7 @@
     "878866843": "2026-12-16",
     "879120510": "2026-12-14",
     "880416499": "2026-12-23",
-    "880447635": "2026-12-09",
+    "880447635": "2026-12-18",
     "880901080": "2026-12-22",
     "913235542": "2026-12-21",
     "913239576": "2026-12-11",
@@ -1875,7 +1883,7 @@
     "metin:atolye_reels": 8,
     "metin:urun_karti": 8,
     "metin:tek_model_renkler": 8,
-    "metin:musteri_vitrini": 7,
+    "metin:musteri_vitrini": 8,
     "metin:egitici_reels": 7,
     "egitici": 7
   }
