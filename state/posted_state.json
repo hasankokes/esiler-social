@@ -1875,6 +1875,13 @@
       ],
       "metin": 0,
       "olusturma": "2026-12-18T13:00:57.511Z"
+    },
+    "2026-12-19_cmt-egitici": {
+      "urunler": [],
+      "yedek_urunler": [],
+      "metin": 7,
+      "ipucu_seti": 7,
+      "olusturma": "2026-12-19T08:01:28.755Z"
     }
   },
   "one_cikanlar": {
@@ -1914,7 +1921,7 @@
     "metin:urun_karti": 8,
     "metin:tek_model_renkler": 8,
     "metin:musteri_vitrini": 8,
-    "metin:egitici_reels": 7,
-    "egitici": 7
+    "metin:egitici_reels": 8,
+    "egitici": 8
   }
 }
