@@ -2,39 +2,6 @@
   "surum": 1,
   "yayin_baslangic": "2026-11-01T21:00:00.000Z",
   "paylasimlar": {
-    "2026-11-02_pzt-yeni-gelenler": {
-      "instagram": {
-        "id": "18113983625580160",
-        "url": "https://www.instagram.com/stories/esilertriko/4022210289952743801",
-        "zaman": "2026-11-03T11:20:59.316Z"
-      },
-      "facebook": {
-        "id": "1105416955817692",
-        "zaman": "2026-11-03T11:21:06.265Z"
-      }
-    },
-    "2026-11-02_pzt-kartela": {
-      "instagram": {
-        "id": "18111620797924342",
-        "url": "https://www.instagram.com/p/DfRw3HhjWlU/",
-        "zaman": "2026-11-03T11:22:05.555Z"
-      },
-      "facebook": {
-        "id": "1395188817009914_122100640143535735",
-        "zaman": "2026-11-03T11:22:29.183Z"
-      }
-    },
-    "2026-11-02_pzt-anket": {
-      "instagram": {
-        "id": "18115253399164175",
-        "url": "https://www.instagram.com/stories/esilertriko/4022211141942881265",
-        "zaman": "2026-11-03T11:22:40.961Z"
-      },
-      "facebook": {
-        "id": "1478160080936438",
-        "zaman": "2026-11-03T11:22:47.101Z"
-      }
-    },
     "2026-11-03_sal-sevke-hazir": {
       "instagram": {
         "id": "18503169763105513",
@@ -1313,34 +1280,6 @@
     }
   },
   "planlar": {
-    "2026-11-02_pzt-yeni-gelenler": {
-      "urunler": [
-        "938046666",
-        "936775136",
-        "936546630",
-        "936568714"
-      ],
-      "yedek_urunler": [],
-      "metin": 0,
-      "olusturma": "2026-10-30T12:17:07.400Z"
-    },
-    "2026-11-02_pzt-kartela": {
-      "urunler": [
-        "938046666"
-      ],
-      "yedek_urunler": [],
-      "metin": 0,
-      "olusturma": "2026-10-30T12:17:08.880Z"
-    },
-    "2026-11-02_pzt-anket": {
-      "urunler": [
-        "936775136",
-        "936546630"
-      ],
-      "yedek_urunler": [],
-      "metin": 0,
-      "olusturma": "2026-10-30T12:17:14.550Z"
-    },
     "2026-11-03_sal-sevke-hazir": {
       "urunler": [
         "936775136",
